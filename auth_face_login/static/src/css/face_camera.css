@@ -1,0 +1,29 @@
+.face-camera-wrapper {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(0,0,0,0.7);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.face-camera-wrapper video {
+    width: min(90vw, 420px);
+    height: min(70vh, 620px);
+
+    object-fit: cover;
+    border-radius: 18px;
+
+    border: 3px solid #fff;
+    box-shadow: 0 15px 40px rgba(0,0,0,.6);
+}
+.face-camera-wrapper::after {
+    content: "Posisikan wajah di tengah";
+    position: absolute;
+    bottom: 40px;
+    color: #fff;
+    font-size: 14px;
+    opacity: 0.8;
+}
